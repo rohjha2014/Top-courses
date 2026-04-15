@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/rohjha2014/Top-courses.git/static/css/main.7934dddb.css",
+    "main.js": "/rohjha2014/Top-courses.git/static/js/main.409c2362.js",
+    "index.html": "/rohjha2014/Top-courses.git/index.html",
+    "main.7934dddb.css.map": "/rohjha2014/Top-courses.git/static/css/main.7934dddb.css.map",
+    "main.409c2362.js.map": "/rohjha2014/Top-courses.git/static/js/main.409c2362.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7934dddb.css",
+    "static/js/main.409c2362.js"
+  ]
+}
